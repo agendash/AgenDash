@@ -1,20 +1,18 @@
-# AgenDash Website
+# AgenDash
 
-Static website for introducing AgenDash, AgenSense, AgenLeash, downloads, and documentation entry points.
+AgenDash is a cross-platform command center for AI coding agents, voice interaction, approvals, and hardware-aware agent surfaces.
 
-## Structure
+This repository is currently public for project documentation and GitHub Pages hosting. Product source code and release artifacts are not published here yet.
 
-- `index.html`: AgenDash overview, positioning, features, release path, documentation center, downloads, GitHub links, and credits.
-- `docs/index.html`: documentation center.
-- `docs/agensense/index.html`: AgenSense documentation entry.
-- `docs/agenleash/index.html`: AgenLeash documentation entry.
-- `downloads/index.html`: download center.
-- `assets/i18n.js`: browser-language linked English / Chinese text switching with manual override.
+## Website
 
-## Preview
+The public website is published from the `gh-pages` branch:
 
-Open `index.html` directly in a browser, or run a local static server:
+https://agendash.github.io/AgenDash/
 
-```sh
-python3 -m http.server 4173
-```
+## Status
+
+- Documentation site: public
+- Client packages: coming soon
+- Service packages: coming soon
+- Source access: not open yet

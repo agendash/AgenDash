@@ -1,0 +1,4 @@
+.DS_Store
+.server.log
+DESIGN.md
+assets/generated/*.workflow.json

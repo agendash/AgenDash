@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AgenSense Documentation</title>
+    <link rel="stylesheet" href="../../assets/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="brand" href="../../index.html"><span class="brand-mark">AD</span><span>AgenDash</span></a>
+        <div class="nav-links">
+          <a href="../../index.html" data-nav="home">Home</a>
+          <a href="../index.html" data-nav="docs">Docs</a>
+          <a href="../../downloads/index.html" data-nav="downloads">Downloads</a>
+          <a href="../../index.html#github" data-nav="github">GitHub</a>
+          <a href="../../index.html#credits" data-nav="credits">Credits</a>
+        </div>
+        <div class="nav-actions">
+          <details class="nav-menu docs-menu">
+            <summary aria-label="Documentation shortcuts" title="Documentation shortcuts">
+              <svg class="nav-menu-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M6 5h8a4 4 0 0 1 4 4v10H10a4 4 0 0 0-4 4V5Z"></path>
+                <path d="M18 19h-8a4 4 0 0 0-4 4"></path>
+                <path d="M9 9h5"></path>
+                <path d="M9 12h5"></path>
+              </svg>
+              <span class="sr-only">Documentation</span>
+              <svg class="nav-menu-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"></path></svg>
+            </summary>
+            <div class="nav-menu-panel">
+              <a href="../index.html"><strong>AgenDash</strong><span>Docs</span></a>
+              <a href="index.html"><strong>AgenSense</strong><span>Docs</span></a>
+              <a href="../agenleash/index.html"><strong>AgenLeash</strong><span>Docs</span></a>
+            </div>
+          </details>
+          <details class="nav-menu repo-menu">
+            <summary aria-label="GitHub repository shortcuts" title="GitHub repository shortcuts">
+              <svg class="nav-menu-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 5h6l2 2h6a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z"></path>
+                <path d="M8 13h8"></path>
+                <path d="M8 16h5"></path>
+              </svg>
+              <span class="sr-only">Repositories</span>
+              <svg class="nav-menu-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"></path></svg>
+            </summary>
+            <div class="nav-menu-panel">
+              <a href="https://github.com/agendash/AgenDash"><strong>AgenDash</strong><span>Repository</span></a>
+              <a href="https://github.com/agendash/AgenSense"><strong>AgenSense</strong><span>Repository</span></a>
+              <a href="https://github.com/agendash/AgenLeash"><strong>AgenLeash</strong><span>Repository</span></a>
+              <a href="https://github.com/agendash/M5CardputerZero-Agendash"><strong>Firmware</strong><span>Repository</span></a>
+            </div>
+          </details>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="page-hero">
+        <p class="eyebrow">Voice and model gateway</p>
+        <h1>AgenSense adds voice input and ASR/TTS routing to AgenDash.</h1>
+        <p>
+          AgenDash can operate with keyboard input through AgenLeash alone. Add AgenSense
+          when you want voice commands, LocalAI provider routing, and hardware speech workflows.
+        </p>
+      </section>
+      <section class="section">
+        <div class="section-inner">
+          <div class="grid-3">
+            <article class="feature">
+              <h3>Direct inference API</h3>
+              <p>Use shared ASR, LLM, and TTS endpoints with provider profiles.</p>
+            </article>
+            <article class="feature">
+              <h3>LocalAI default</h3>
+              <p>The documented local profile points at an OpenAI-compatible LocalAI endpoint.</p>
+            </article>
+            <article class="feature">
+              <h3>Device compatibility</h3>
+              <p>Bootstrap, device tokens, telemetry, and realtime voice WebSocket support.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="section-inner">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Release notes</p>
+              <h2>Add the voice gateway when the core stack is running.</h2>
+            </div>
+            <p>AgenDash expects optional AgenSense voice services at <code>127.0.0.1:8080</code>. Public install artifacts and deployment notes are being prepared.</p>
+          </div>
+          <code class="code">AgenSense package and deployment instructions are coming soon.</code>
+          <p class="note">
+            If AgenLeash also uses host port 8081, move LocalAI to another host port or run LocalAI
+            inside Compose networking before registering the provider profile.
+          </p>
+          <div class="grid-2 mt-16">
+            <a class="doc-link" href="https://github.com/agendash/AgenSense/blob/main/docs/localai.md">
+              <h3>LocalAI setup</h3>
+              <p>Model names, provider URL, and Docker Compose path.</p>
+            </a>
+            <a class="doc-link" href="https://github.com/agendash/AgenSense/blob/main/docs/protocol.md">
+              <h3>Realtime protocol</h3>
+              <p>Device and voice WebSocket message contract.</p>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <span>AgenSense docs</span>
+      <a href="../index.html">Documentation center</a>
+    </footer>
+    <script src="../../assets/app.js"></script>
+    <script src="../../assets/i18n.js"></script>
+  </body>
+</html>

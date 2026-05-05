@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AgenDash Documentation</title>
+    <link rel="stylesheet" href="../assets/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="brand" href="../index.html"><span class="brand-mark">AD</span><span>AgenDash</span></a>
+        <div class="nav-links">
+          <a href="../index.html" data-nav="home">Home</a>
+          <a href="index.html" data-nav="docs">Docs</a>
+          <a href="../downloads/index.html" data-nav="downloads">Downloads</a>
+          <a href="../index.html#github" data-nav="github">GitHub</a>
+          <a href="../index.html#credits" data-nav="credits">Credits</a>
+        </div>
+        <div class="nav-actions">
+          <details class="nav-menu docs-menu">
+            <summary aria-label="Documentation shortcuts" title="Documentation shortcuts">
+              <svg class="nav-menu-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M6 5h8a4 4 0 0 1 4 4v10H10a4 4 0 0 0-4 4V5Z"></path>
+                <path d="M18 19h-8a4 4 0 0 0-4 4"></path>
+                <path d="M9 9h5"></path>
+                <path d="M9 12h5"></path>
+              </svg>
+              <span class="sr-only">Documentation</span>
+              <svg class="nav-menu-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"></path></svg>
+            </summary>
+            <div class="nav-menu-panel">
+              <a href="index.html"><strong>AgenDash</strong><span>Docs</span></a>
+              <a href="agensense/index.html"><strong>AgenSense</strong><span>Docs</span></a>
+              <a href="agenleash/index.html"><strong>AgenLeash</strong><span>Docs</span></a>
+            </div>
+          </details>
+          <details class="nav-menu repo-menu">
+            <summary aria-label="GitHub repository shortcuts" title="GitHub repository shortcuts">
+              <svg class="nav-menu-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 5h6l2 2h6a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z"></path>
+                <path d="M8 13h8"></path>
+                <path d="M8 16h5"></path>
+              </svg>
+              <span class="sr-only">Repositories</span>
+              <svg class="nav-menu-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"></path></svg>
+            </summary>
+            <div class="nav-menu-panel">
+              <a href="https://github.com/agendash/AgenDash"><strong>AgenDash</strong><span>Repository</span></a>
+              <a href="https://github.com/agendash/AgenSense"><strong>AgenSense</strong><span>Repository</span></a>
+              <a href="https://github.com/agendash/AgenLeash"><strong>AgenLeash</strong><span>Repository</span></a>
+              <a href="https://github.com/agendash/M5CardputerZero-Agendash"><strong>Firmware</strong><span>Repository</span></a>
+            </div>
+          </details>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="page-hero">
+        <p class="eyebrow">Documentation center</p>
+        <h1>Operate AgenDash as a local-first agent control stack.</h1>
+        <p>
+          Start with AgenLeash for AI coding sessions, run AgenDash as the client,
+          then add AgenSense when voice input and ASR/TTS routing are needed.
+        </p>
+      </section>
+      <section class="section">
+        <div class="section-inner">
+          <div class="grid-3">
+            <a class="doc-link" href="../index.html#positioning">
+              <h3>AgenDash overview</h3>
+              <p>Product positioning, scene model, and user-facing workflow.</p>
+            </a>
+            <a class="doc-link" href="agensense/index.html">
+              <h3>AgenSense</h3>
+              <p>Voice gateway, LocalAI defaults, device protocol, provider registry.</p>
+            </a>
+            <a class="doc-link" href="agenleash/index.html">
+              <h3>AgenLeash</h3>
+              <p>Agent runtime gateway, adapters, sessions, and WebSocket events.</p>
+            </a>
+          </div>
+        </div>
+      </section>
+      <section id="local-topology" class="section">
+        <div class="section-inner">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Local topology</p>
+              <h2>Default ports and responsibilities.</h2>
+            </div>
+            <p>
+              AgenLeash is the required runtime path for keyboard-driven agent sessions.
+              AgenSense is an optional voice layer that can be tested, deployed, and
+              replaced independently.
+            </p>
+          </div>
+          <div class="topology-diagram" aria-label="AgenDash local topology">
+            <div class="topology-group clients">
+              <div class="topology-title">Client surfaces</div>
+              <div class="topology-nodes">
+                <div class="topology-node"><strong>Desktop clients</strong><span>macOS, Windows, Linux</span></div>
+                <div class="topology-node"><strong>Mobile and TV</strong><span>Android, Android TV, iOS, iPadOS</span></div>
+                <div class="topology-node"><strong>Companion hardware</strong><span>ESP32-S3, M5Stack, HMI displays</span></div>
+              </div>
+            </div>
+            <div class="topology-gateway">
+              <div>
+                <div class="topology-gateway-icon">AI</div>
+                <strong>AgenSense</strong>
+                <span>Optional AI Voice Gateway for ASR, TTS, and provider routing</span>
+              </div>
+            </div>
+            <div class="topology-group servers">
+              <div class="topology-title">AgenLeash servers</div>
+              <div class="topology-nodes">
+                <div class="topology-node"><strong>Workstation node</strong><span>Codex, Claude Code, OpenCode</span></div>
+                <div class="topology-node"><strong>Build or lab machine</strong><span>Independent workspace, independent token</span></div>
+                <div class="topology-node"><strong>Remote dev server</strong><span>Multiple AgenLeash nodes flow into AgenDash</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="grid-3">
+            <article class="metric">
+              <h3>AgenDash</h3>
+              <p class="lead">Client application: HMI, Chat, Dashboard, approvals, settings.</p>
+            </article>
+            <article class="metric">
+              <h3>AgenLeash :8081</h3>
+              <p class="lead">Required runtime bridge: Codex, Claude Code, OpenCode, session events.</p>
+            </article>
+            <article class="metric">
+              <h3>AgenSense :8080</h3>
+              <p class="lead">Optional voice layer: ASR, LLM, TTS, voice sessions, devices.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <span>AgenDash documentation</span>
+      <a href="../index.html">Home</a>
+    </footer>
+    <script src="../assets/app.js"></script>
+    <script src="../assets/i18n.js"></script>
+  </body>
+</html>
